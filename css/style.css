@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Kaushan+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Kaushan+Script&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+/*Limpar as configurações do navergador*/
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.container{
+    display: flex; /*criar duas colunas iguais*/
+    gap: 20px; /*espaçamento entre as colunas*/
+}
+.bloco{
+    background-color: rgb(134, 209, 238);
+    flex: 1; /*cada bloco ocupa o mesmo espaço*/
+    padding: 20px; /*espaçamento interno*/
+    border-radius: 10px; /*bordas arredondadas*/
+    box-shadow: 2px 2px 6px rgba(rgb(0, 0, 0,1));
+
+}
+h2.texto{
+    font-family: "Ubuntu", sans-serif;
+    text-align: center;
+    font-size: 2em;
+    
+}
+h1{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(60, 176, 211);
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: rgb(82, 82, 80);
+    text-align: center;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+img{
+    display: block;
+    margin: 0 auto ;
+    max-width: 100%;
+}
+header{
+    background: linear-gradient(to bottom, #89c6f8, #ebeae9, #89c6f8);
+}
+
+footer{
+    background: linear-gradient(to top, #89c6f8, #ebeae9, #89c6f8);
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(66, 65, 65);
+    text-align: center;
+
+}
+h6{
+    text-align: right;
+    padding: 2px;
+}
+div{
+    background-color: white;
+    display: block;
+    margin: 0 auto;
+    text-align: justify;
+    width: 85%;
+    padding: 2%;
+    border-radius: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+body{
+    background-color: #89c6f8;
+}
